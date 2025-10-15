@@ -1,0 +1,138 @@
+{
+  "2025-10-15": [
+    {
+      "order_no": "20251015_001",
+      "datetime": "2025-10-15 10:52:26",
+      "items": [
+        {
+          "menu_index": 0,
+          "name": "Espresso",
+          "price": 40,
+          "quantity": 1,
+          "addons_per_cup": [
+            []
+          ]
+        },
+        {
+          "menu_index": 2,
+          "name": "Cappuccino",
+          "price": 60,
+          "quantity": 3,
+          "addons_per_cup": [
+            [],
+            [],
+            []
+          ]
+        }
+      ],
+      "total": 220,
+      "paid": 250.0,
+      "change": 30.0,
+      "total_str": "220 บาท",
+      "paid_str": "250 บาท"
+    },
+    {
+      "order_no": "20251015_002",
+      "datetime": "2025-10-15 11:02:37",
+      "items": [
+        {
+          "menu_index": 0,
+          "name": "Espresso",
+          "price": 40,
+          "quantity": 2,
+          "addons_per_cup": [
+            [],
+            []
+          ]
+        }
+      ],
+      "total": 80,
+      "paid": 80.0,
+      "change": 0.0,
+      "total_str": "80 บาท",
+      "paid_str": "80 บาท"
+    },
+    {
+      "order_no": "20251015_003",
+      "datetime": "2025-10-15 11:13:18",
+      "items": [
+        {
+          "menu_index": 0,
+          "name": "Espresso",
+          "price": 40,
+          "quantity": 1,
+          "addons_per_cup": [
+            []
+          ]
+        }
+      ],
+      "total": 40,
+      "paid": 50.0,
+      "change": 10.0,
+      "total_str": "40 Baht",
+      "paid_str": "50 Baht"
+    },
+    {
+      "order_no": "20251015_004",
+      "datetime": "2025-10-15 11:16:39",
+      "items": [
+        {
+          "menu_index": 0,
+          "name": "Espresso",
+          "price": 40,
+          "quantity": 1,
+          "addons_per_cup": [
+            [
+              {
+                "name": "Whipped Cream",
+                "price": 10
+              }
+            ]
+          ]
+        }
+      ],
+      "total": 50,
+      "paid": 60.0,
+      "change": 10.0,
+      "total_str": "50 Baht",
+      "paid_str": "60 Baht"
+    },
+    {
+      "order_no": "20251015_005",
+      "datetime": "2025-10-15 11:18:27",
+      "items": [
+        {
+          "menu_index": 0,
+          "name": "Espresso",
+          "price": 40,
+          "quantity": 2,
+          "addons_per_cup": [
+            [
+              {
+                "name": "Whipped Cream",
+                "price": 10
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "menu_index": 3,
+          "name": "Matcha Latte",
+          "price": 70,
+          "quantity": 3,
+          "addons_per_cup": [
+            [],
+            [],
+            []
+          ]
+        }
+      ],
+      "total": 300,
+      "paid": 320.0,
+      "change": 20.0,
+      "total_str": "300 Baht",
+      "paid_str": "320 Baht"
+    }
+  ]
+}

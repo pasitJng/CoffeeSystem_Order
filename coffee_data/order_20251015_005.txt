@@ -1,0 +1,17 @@
+----------------------------------------
+     ☕ Coffee Harmony Shop
+----------------------------------------
+Order No: 20251015_005
+Date/Time: 2025-10-15 11:18:27
+
+Items:
+ - Espresso x2  @ 40 Baht
+    * Cup 1 Add-ons: Whipped Cream (+10)
+ - Matcha Latte x3  @ 70 Baht
+
+Total: 300 Baht
+Paid: 320 Baht
+Change: 20 Baht
+----------------------------------------
+  Thank you for visiting ❤️
+----------------------------------------
